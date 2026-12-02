@@ -1,0 +1,101 @@
+*{
+margin-top: 0%;
+padding:0%;
+box-sizing: border-box;
+}
+.mean{
+height: 100px;
+width: 815px;
+border:2px solid black;
+background-color: grey;
+
+
+
+}
+.text{
+    text-align: center;
+}
+.mean1{
+    height: 150px;
+    width: 200px;
+    border:1px solid black;
+    background-color:rgb(179, 19, 112) ;
+}
+.text1{
+    text-align: center;
+    margin: top 15px;
+}
+.mean2{
+    height: 150px;
+    width: 200px;
+    border: 1px;
+    background-color:purple ;
+    margin-left: 205px;
+    margin-top: -150px;
+}
+.text2{
+    text-align: center;
+}
+.mean3{
+    height: 150px;
+    width: 200px;
+    border: 1px solid black;
+    background-color: rgb(75, 10, 75);
+    margin-left: 410px;
+    margin-top: -150px;
+    text-align: center;
+}
+.mean4{
+    height: 150px;
+    width: 200px;
+    border: 1px solid black;
+    background-color: blue;
+    margin-left: 615px;
+    margin-top: -150px;
+    text-align: center;
+}
+.mean5{
+    height: 150PX;
+    width: 200PX;
+    border: 1px solid black;
+    background-color: green;
+    margin-top: 5px;
+    text-align: center;
+}
+.mean6{
+    height: 150px;
+    width: 200PX;
+    border: 1px solid black;
+    background-color: greenyellow;
+    margin-left: 205px;
+    margin-top: -150px;
+    text-align: center;
+
+}
+.mean7{
+    height: 150px;
+    width: 200px;
+    border: 1px solid black;
+    background-color: brown;
+    text-align: center;
+    margin-left: 410px;
+    margin-top: -150px;
+}
+.mean8{
+    height: 150px;
+    width: 200px;
+    border: 1px solid black;
+    background-color: rgb(241, 46, 79);
+    margin-left: 615px;
+    margin-top: -150px;
+    text-align: center;
+
+}
+.mean9{
+    height: 100px;
+    width: 815px;
+    border: 1px solid black;
+    background-color: grey;
+    text-align: center;
+}
+
